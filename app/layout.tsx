@@ -1,0 +1,4 @@
+﻿import type { Metadata } from "next";
+import "./globals.css";
+export const metadata:Metadata={metadataBase:new URL("https://alexchen.dev"),title:"Alex Chen — Full-Stack Engineer",description:"Portfolio of Alex Chen, a full-stack engineer and creative coder building resilient systems and tactile interfaces.",icons:{icon:"/favicon.svg"},openGraph:{title:"Alex Chen — Full-Stack Engineer",description:"Resilient systems. Tactile interfaces.",images:[{url:"/og.png",width:1536,height:1024,alt:"Alex Chen terminal portfolio"}]},twitter:{card:"summary_large_image",title:"Alex Chen — Full-Stack Engineer",description:"Resilient systems. Tactile interfaces.",images:["/og.png"]}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}

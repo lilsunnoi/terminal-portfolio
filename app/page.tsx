@@ -12,7 +12,7 @@ const skills = [["Java",8],["C#",8],["HTML",9],["CSS",9],["JavaScript",8],["PHP"
 function Prompt({cmd}:{cmd:string}) { return <div className="prompt"><b>thanusin@portfolio</b><span>:</span><i>~</i><em>$</em><span>{cmd}</span></div> }
 
 export default function Home(){
- const [copied,setCopied]=useState(false); const email="thanusin.leenarat@example.com";
+ const [copied,setCopied]=useState(false); const email="lolofwhat@gmail.com";
  async function copy(){await navigator.clipboard.writeText(email);setCopied(true);setTimeout(()=>setCopied(false),1600)}
  return <main className="shell"><div className="glow g1"/><div className="glow g2"/><div className="terminal">
   <header><div className="dots"><i/><i/><i/></div><span>thanusin@portfolio: ~</span><small>● SECURE</small></header>

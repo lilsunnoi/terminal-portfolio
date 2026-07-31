@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "sqlite",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1785473223053,
+      "tag": "0000_adorable_magdalene",
+      "breakpoints": true
+    }
+  ]
 }

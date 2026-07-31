@@ -1,17 +1,24 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "thanusin-terminal-portfolio",
-  "compatibility_date": "2026-07-31",
-  "compatibility_flags": [
-    "nodejs_compat"
-  ],
-  "main": "./worker/index.ts",
-  "assets": {
-    "directory": "dist/client",
-    "not_found_handling": "none",
-    "binding": "ASSETS"
-  },
-  "images": {
-    "binding": "IMAGES"
-  }
+    "$schema":  "node_modules/wrangler/config-schema.json",
+    "name":  "thanusin-terminal-portfolio",
+    "compatibility_date":  "2026-07-31",
+    "compatibility_flags":  [
+                                "nodejs_compat"
+                            ],
+    "main":  "./worker/index.ts",
+    "assets":  {
+                   "directory":  "dist/client",
+                   "not_found_handling":  "none",
+                   "binding":  "ASSETS"
+               },
+    "images":  {
+                   "binding":  "IMAGES"
+               },
+    "d1_databases":  [
+                         {
+                             "database_name":  "thanusin-portfolio-reviews",
+                             "database_id":  "40b425b2-029f-440f-b27f-84e2d3fd41be",
+                             "binding":  "DB"
+                         }
+                     ]
 }

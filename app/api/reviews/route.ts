@@ -31,8 +31,8 @@ export async function POST(request: Request) {
     if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
       return Response.json({ error: "Rating must be between 1 and 5." }, { status: 400 });
     }
-    if (comment.length < 3 || comment.length > 300) {
-      return Response.json({ error: "Review must be 3–300 characters." }, { status: 400 });
+    if (comment.length > 300) {
+      return Response.json({ error: "Review must not exceed 300 characters." }, { status: 400 });
     }
 
     const review = await createReview(name, rating, comment);
